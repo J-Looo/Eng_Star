@@ -2,7 +2,7 @@
 
 ## 遊戲名稱與版本
 - 遊戲名稱：英格里許之星
-- 版本：v0.0.111（2026-12-11 檢查 `star_v0.0.111_HTML.html`，約 8,580 行、2.5 MB）
+- 版本：v0.0.112 (index.html, 2026-12-13)
 - 檔案：單一 HTML 檔案，repo 裡檔名維持 `index.html`
 - 注意：檔案仍載入 Tailwind／Google Fonts／SheetJS CDN，離線時外觀與 Excel 匯入可能受影響
 - 語言：zh-TW
